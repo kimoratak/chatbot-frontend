@@ -316,9 +316,9 @@ export default function FAQPage() {
                 </div>
 
                 {/* Meta Options */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="grid grid-cols-1  gap-4">
                   <div>
-                    <label className="block text-sm font-medium text-slate-700 mb-1.5">หมวดหมู่</label>
+                    <label className="block text-sm font-medium text-slate-700 mb-1.5 w-full">หมวดหมู่</label>
                     <select
                       value={currentFaq.category || 'ทั่วไป'}
                       onChange={e => setCurrentFaq({...currentFaq, category: e.target.value})}
@@ -329,7 +329,7 @@ export default function FAQPage() {
                       ))}
                     </select>
                   </div>
-                  <div>
+                  {/* <div>
                     <label className="block text-sm font-medium text-slate-700 mb-1.5">สถานะ</label>
                     <div className="flex items-center gap-4 mt-2">
                       <label className="flex items-center gap-2 cursor-pointer">
@@ -353,7 +353,7 @@ export default function FAQPage() {
                         <span className="text-sm text-slate-700">ฉบับร่าง</span>
                       </label>
                     </div>
-                  </div>
+                  </div> */}
                 </div>
               </div>
 

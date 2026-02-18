@@ -12,6 +12,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Bot,
+  HelpCircle,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -36,21 +37,21 @@ const menuItems = [
     href: '/admin/categories',
     icon: FolderOpen,
   },
-  // {
-  //   title: 'FAQ (คำถามที่พบบ่อย)', // เพิ่มเมนู FAQ
-  //   href: '/admin/FAQ',
-  //   icon: HelpCircle,
-  // },
   {
-    title: "ประวัติแชท",
-    href: "/admin/conversations",
+    title: 'FAQ (คำถามที่พบบ่อย)', // เพิ่มเมนู FAQ
+    href: '/admin/FAQ',
+    icon: HelpCircle,
+  },
+  {
+    title: "คำถามที่ยังไม่สามารถตอบได้",
+    href: "/admin/unanswered",
     icon: MessageSquare,
   },
-  {
-    title: "ตั้งค่าระบบ",
-    href: "/admin/settings",
-    icon: Settings,
-  },
+  // {
+  //   title: "ตั้งค่าระบบ",
+  //   href: "/admin/settings",
+  //   icon: Settings,
+  // },
 ];
 
 export function AdminSidebar({
